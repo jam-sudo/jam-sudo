@@ -25,9 +25,9 @@ Preregistered, leakage-controlled evaluation for perturbation-response predictio
 Topology-compiled PBPK model: the body as a 34-compartment typed directed multigraph with YAML-configured ODE assembly.
 - Preprint: [ChemRxiv, doi:10.26434/chemrxiv.15004452](https://doi.org/10.26434/chemrxiv.15004452)
 
-**Virtual Cell Challenge 2026** · in progress
+**[Virtual Cell Challenge 2026](https://jam-sudo.github.io/vcc2026-writeup/)** · Python
 
-Competing in the Arc Institute challenge on zero-shot perturbation prediction; a write-up of the approach and results will follow.
+As a solo entrant, I used public CRISPRi screens to predict how three unseen cell lines would respond to 300 gene knockdowns. I finished 177th of 807 teams with a final score of 0.18280553.
 
 ### Contact
 
