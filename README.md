@@ -12,6 +12,10 @@ Perturb-seq raw-read pipeline: FASTQ to count matrices, per-cell guide assignmen
 - Byte-identical output across local Docker, SLURM Singularity, and a 12-sample SLURM run
 - nf-test coverage, CI, versioned releases with a Zenodo DOI
 
+**[Perturb-seq and DepMap](https://github.com/jam-sudo/perturbseq-de-depmap)** · R, edgeR, Python
+
+In a preregistered comparison of 8,476 K562 gene knockdowns with DepMap, larger transcriptional responses tracked stronger genetic dependency. The association persisted after calibration for cell count. Across 638 shared targets, K562 and RPE1 fell short of the registered threshold for response conservation.
+
 **[ALIVE](https://github.com/jam-sudo/alive)** · Python
 
 Preregistered, leakage-controlled evaluation for perturbation-response prediction on Replogle K562 Perturb-seq: an error-aware trust gate with a split-conformal error bound, scored once on a sealed cohort. Result: the error bound was valid; the gate did not beat its comparators. Ongoing work covers combinatorial perturbations (Norman K562 CRISPRa).
