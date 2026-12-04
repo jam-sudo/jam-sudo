@@ -14,7 +14,7 @@ Perturb-seq raw-read pipeline: FASTQ to count matrices, per-cell guide assignmen
 
 **[Perturb-seq and DepMap](https://github.com/jam-sudo/perturbseq-de-depmap)** · R, edgeR, Python
 
-In a preregistered comparison of 8,476 K562 gene knockdowns with DepMap, larger transcriptional responses tracked stronger genetic dependency. The association persisted after calibration for cell count. Across 638 shared targets, K562 and RPE1 fell short of the registered threshold for response conservation.
+In a preregistered comparison of 8,476 K562 gene knockdowns with DepMap, larger transcriptional responses tracked stronger genetic dependency (adjusted Spearman ρ = −0.36; −0.26 after post hoc calibration for cell count). Across 638 shared targets, K562 and RPE1 fell short of the registered threshold for response conservation.
 
 **[ALIVE](https://github.com/jam-sudo/alive)** · Python
 
