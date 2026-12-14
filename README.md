@@ -18,6 +18,8 @@ Perturb-seq raw-read pipeline: FASTQ to count matrices, per-cell guide assignmen
 
 In a preregistered comparison of 8,476 K562 gene knockdowns with DepMap, larger transcriptional responses tracked stronger genetic dependency (adjusted Spearman ρ = −0.36; −0.26 after post hoc calibration for cell count). Across 638 shared targets, K562 and RPE1 fell short of the registered threshold for response conservation.
 
+**[Tahoe-100M and DepMap](https://github.com/jam-sudo/tahoe-target-dependency)** · I found little correlation between target dependency and adjusted transcriptional response within drugs (exploratory median ρ = 0.031 across 25 drugs).
+
 **[ALIVE](https://github.com/jam-sudo/alive)** · Python
 
 Preregistered, leakage-controlled evaluation for perturbation-response prediction on Replogle K562 Perturb-seq: an error-aware trust gate with a split-conformal error bound, scored once on a sealed cohort. Result: the error bound was valid; the gate did not beat its comparators. Ongoing work covers combinatorial perturbations (Norman K562 CRISPRa).
