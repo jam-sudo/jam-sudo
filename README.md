@@ -27,7 +27,7 @@ Preregistered, leakage-controlled evaluation for perturbation-response predictio
 **[Sisyphus](https://github.com/jam-sudo/Sisyphus)** · Python
 
 Topology-compiled PBPK model: the body as a 34-compartment typed directed multigraph with YAML-configured ODE assembly.
-- Preprint: [ChemRxiv, doi:10.26434/chemrxiv.15004452](https://doi.org/10.26434/chemrxiv.15004452)
+- Preprint: [ChemRxiv, doi:10.26434/chemrxiv.15004452/v5](https://chemrxiv.org/doi/full/10.26434/chemrxiv.15004452/v5)
 
 **[Virtual Cell Challenge 2026](https://jam-sudo.github.io/vcc2026-writeup/)** · Python
 
